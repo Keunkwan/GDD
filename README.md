@@ -263,7 +263,7 @@ windows T1 (far), T0 (base) and T2 (post) are counted in event time.
 | 2026b | Table 1 (Proposition 99), Table 2 (Card–Krueger), castle doctrine: interactions, M_B, M_H, normal and bootstrap bounds | exact to two decimals (bootstrap with seed 1) |
 | 2026b | Conley–Taber bounds (median of 20 sets) | within simulation noise (±0.02) |
 | 2026c | Table 5 and Table A.1: M_B and bounds by scale, claim rule, minimum effect, R(λ) | exact |
-| 2026d | Table 4: interactions, M_B, RMS gaps, AR(1) coefficient, four bounds | exact for non-West; West bounds within 0.01 |
+| 2026d | Table 4: interactions, M_B, RMS gaps, AR(1) coefficient, four bounds | exact |
 | 2026e | Table 1 Monte Carlo (new draws, 1,000 replications): breakdown values, κ, coverage, median bounds | within Monte Carlo error; coverage ≥ 0.995 |
 
 `replication/reproduce.R` does the same in R (`reproduce_R_output.txt`). The R
