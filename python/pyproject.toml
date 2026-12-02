@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gdd"
+version = "1.0.0"
+description = "Generalized Difference-in-Differences (GDD): placebo-based honest DiD, Box-Cox scale choice, synthetic control and staggered adoption"
+license = {text = "MIT"}
+authors = [{name = "Keunkwan Ryu", email = "ryu@snu.ac.kr"}]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.22", "pandas>=1.4", "scipy>=1.8"]
+
+[tool.setuptools]
+packages = ["gdd"]
+
+[tool.setuptools.package-data]
+gdd = ["data/*"]

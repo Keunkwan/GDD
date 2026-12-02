@@ -1,0 +1,25 @@
+== 2026b Table 1: Proposition 99 ==
+packs     base=West    gamma=-11.5/3.46/2.12/-18.47  M_B=1.61 M_H=1.16  bounds: MB_L_normal=0.71 MH_L_normal=1.09 MB_L_bootstrap=0.31 MH_L_bootstrap=0.72
+packs     base=nonWest gamma=11.5/-3.46/13.63/-21.93  M_B=1.61 M_H=1.16  bounds: MB_L_normal=1.15 MH_L_normal=1.09 MB_L_bootstrap=0.92 MH_L_bootstrap=0.71
+log_packs base=West    gamma=-0.11/0.07/0.03/-0.3  M_B=2.81 M_H=1.30  bounds: MB_L_normal=1.98 MH_L_normal=1.26 MB_L_bootstrap=1.64 MH_L_bootstrap=1.26
+log_packs base=nonWest gamma=0.11/-0.07/0.14/-0.37  M_B=2.69 M_H=1.30  bounds: MB_L_normal=2.32 MH_L_normal=1.26 MB_L_bootstrap=2.34 MH_L_bootstrap=1.26
+
+== 2026b Table 2: Card-Krueger (384 stores; log 378) ==
+fte     base=PA1 gamma=2.9/4.33 se=2.41/1.54 M_B=1.50 M_H=2.73 bounds: MB_L_normal=0.67 MH_L_normal=0.31 MB_L_bootstrap=0.69 MH_L_bootstrap=0.39
+fte     base=PA2 gamma=-2.9/1.44 se=2.41/1.97 M_B=0.50 M_H=0.66 bounds: MB_L_normal=0 MH_L_normal=0.17 MB_L_bootstrap=0 MH_L_bootstrap=0.2
+log_fte base=PA1 gamma=0.12/0.15 se=0.09/0.06 M_B=1.17 M_H=11.50 bounds: MB_L_normal=0.53 MH_L_normal=0
+log_fte base=PA2 gamma=-0.12/0.02 se=0.09/0.07 M_B=0.17 M_H=0.55 bounds: MB_L_normal=0 MH_L_normal=0
+
+== 2026b castle doctrine (log homicide x 100) ==
+base=SouthNT gamma=5.82/-6.84/5.41/1.46 M_B=0.21 M_H=0.77 bounds: MB_L_normal=0 MH_L_normal=0
+base=OtherNT gamma=-5.82/6.84/-0.42/8.3 M_B=1.21 M_H=0.84 bounds: MB_L_normal=0 MH_L_normal=0
+
+== 2026c Table 5 / A.1: Box-Cox profile ==
+P99 West    M_B log/sqrt/lvl 2.81/2.15/1.61  L 1.98/1.26/0.71  smallest 0.71  min-effect 0.54  R(log/lvl) 0.72/0.35
+P99 nonWest M_B log/sqrt/lvl 2.69/2.09/1.61  L 2.32/1.75/1.15  smallest 1.15  min-effect 0.98  R(log/lvl) 3.35/1.81
+CK PA1      M_B log/sqrt/lvl 1.17/1.25/1.36  L 0.53/0.61/0.65  smallest 0.53  min-effect 0.01  R(log/lvl) 3.65/2.21
+CK PA2      M_B log/sqrt/lvl 0.17/0.25/0.36  L 0/0/0  smallest 0.00  min-effect 0.00  R(log/lvl) 1/0.74
+
+== 2026d Table 4: synthetic control ==
+West     gamma=-9.64/0.23/3.99/-21.7 M_B=2.25 RMS gap base/far 0.45/3.16 rho=0.72 bounds: in_sample_only=2.2 with_in_sample=1.76 out_of_sample=1.7 ar1=0.94
+nonWest  gamma=1.65/5.86/3.77/-12.61 M_B=2.15 RMS gap base/far 0.19/4.79 rho=0.22 bounds: in_sample_only=2.11 with_in_sample=1.4 out_of_sample=1.32 ar1=1.11

@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the papers below and this software."
+title: "gdd: Generalized Difference-in-Differences in Python and R"
+version: 1.0.0
+date-released: 2026-12-01
+license: MIT
+repository-code: "https://github.com/Keunkwan/GDD"
+authors:
+  - family-names: Ryu
+    given-names: Keunkwan
+    affiliation: "Department of Economics, Seoul National University"
+    email: ryu@snu.ac.kr
+references:
+  - type: article
+    authors: [{family-names: Ryu, given-names: Keunkwan}]
+    title: "Generalized Difference-in-Differences: Extending Honest DiD through an Asymmetric LASSO Penalty"
+    year: 2026
+    notes: "Ryu (2026a), working paper"
+  - type: article
+    authors: [{family-names: Ryu, given-names: Keunkwan}]
+    title: "Generalized Difference-in-Differences in Practice: A Robustness Audit of Published Studies"
+    year: 2026
+    notes: "Ryu (2026b), working paper"
+  - type: article
+    authors: [{family-names: Ryu, given-names: Keunkwan}]
+    title: "Treatment Effect Identification When the Transformation Is Unknown: Generalized Difference-in-Differences over the Box-Cox Family"
+    year: 2026
+    notes: "Ryu (2026c), working paper"
+  - type: article
+    authors: [{family-names: Ryu, given-names: Keunkwan}]
+    title: "Generalized Difference-in-Differences with Synthetic Controls: Fitting the Weights without Weakening the Placebos"
+    year: 2026
+    notes: "Ryu (2026d), working paper"
+  - type: article
+    authors: [{family-names: Ryu, given-names: Keunkwan}]
+    title: "Staggered Adoption with Placebos on Both Axes: A Placebo Control Group for Cohort-Time Estimators"
+    year: 2026
+    notes: "Ryu (2026e), working paper"

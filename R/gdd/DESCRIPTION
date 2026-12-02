@@ -1,0 +1,15 @@
+Package: gdd
+Type: Package
+Title: Generalized Difference-in-Differences (GDD)
+Version: 1.0.0
+Authors@R: person("Keunkwan", "Ryu", role = c("aut", "cre"), email = "ryu@snu.ac.kr")
+Description: Placebo-based honest difference-in-differences. Estimates the
+    R-by-C GDD design, the breakdown values M_B and M_H, and their one-sided
+    lower confidence bounds (normal, cluster bootstrap-t, Conley-Taber type);
+    the Box-Cox profile and claim rule; GDD with a synthetic control group;
+    and GDD for staggered adoption. Implements Ryu (2026a-e).
+URL: https://github.com/Keunkwan/GDD
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 3.6)
+Imports: stats, quadprog

@@ -1,0 +1,7 @@
+export(gdd, gdd_adverse, fit_cells, iut_lower_bound, first_failure,
+       boxcox_profile, reference_multiple, gdd_synth, gdd_synth_adverse,
+       simplex_weights, gdd_staggered, event_study,
+       load_prop99, load_card_krueger, load_castle)
+S3method(print, gdd_result)
+importFrom(stats, qnorm, quantile, median, setNames)
+importFrom(utils, modifyList, read.csv, read.table)
