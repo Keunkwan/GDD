@@ -15,24 +15,39 @@ references:
     authors: [{family-names: Ryu, given-names: Keunkwan}]
     title: "Generalized Difference-in-Differences: Extending Honest DiD through an Asymmetric LASSO Penalty"
     year: 2026
-    notes: "Ryu (2026a), working paper"
+    notes: "Ryu (2026a), preprint. SSRN 7777100"
+    doi: 10.5281/zenodo.24743295
+    url: "https://doi.org/10.5281/zenodo.24743295"
+    publisher: {name: Zenodo}
   - type: article
     authors: [{family-names: Ryu, given-names: Keunkwan}]
     title: "Generalized Difference-in-Differences in Practice: A Robustness Audit of Published Studies"
     year: 2026
-    notes: "Ryu (2026b), working paper"
+    notes: "Ryu (2026b), preprint. SSRN 7777161"
+    doi: 10.5281/zenodo.24744435
+    url: "https://doi.org/10.5281/zenodo.24744435"
+    publisher: {name: Zenodo}
   - type: article
     authors: [{family-names: Ryu, given-names: Keunkwan}]
     title: "Treatment Effect Identification When the Transformation Is Unknown: Generalized Difference-in-Differences over the Box-Cox Family"
     year: 2026
-    notes: "Ryu (2026c), working paper"
+    notes: "Ryu (2026c), preprint. SSRN 7777163"
+    doi: 10.5281/zenodo.24745071
+    url: "https://doi.org/10.5281/zenodo.24745071"
+    publisher: {name: Zenodo}
   - type: article
     authors: [{family-names: Ryu, given-names: Keunkwan}]
     title: "Generalized Difference-in-Differences with Synthetic Controls: Fitting the Weights without Weakening the Placebos"
     year: 2026
-    notes: "Ryu (2026d), working paper"
+    notes: "Ryu (2026d), preprint. SSRN 7777258"
+    doi: 10.5281/zenodo.24745440
+    url: "https://doi.org/10.5281/zenodo.24745440"
+    publisher: {name: Zenodo}
   - type: article
     authors: [{family-names: Ryu, given-names: Keunkwan}]
     title: "Staggered Adoption with Placebos on Both Axes: A Placebo Control Group for Cohort-Time Estimators"
     year: 2026
-    notes: "Ryu (2026e), working paper"
+    notes: "Ryu (2026e), preprint. SSRN 7777299"
+    doi: 10.5281/zenodo.24745823
+    url: "https://doi.org/10.5281/zenodo.24745823"
+    publisher: {name: Zenodo}

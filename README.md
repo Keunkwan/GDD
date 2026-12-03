@@ -278,11 +278,11 @@ Run the fast checks with `pytest python/tests`.
 Please cite the paper whose method you use, and this software (see
 `CITATION.cff`).
 
-- Ryu, K. (2026a). Generalized Difference-in-Differences: Extending Honest DiD through an Asymmetric LASSO Penalty.
-- Ryu, K. (2026b). Generalized Difference-in-Differences in Practice: A Robustness Audit of Published Studies.
-- Ryu, K. (2026c). Treatment Effect Identification When the Transformation Is Unknown: Generalized Difference-in-Differences over the Box–Cox Family.
-- Ryu, K. (2026d). Generalized Difference-in-Differences with Synthetic Controls: Fitting the Weights without Weakening the Placebos.
-- Ryu, K. (2026e). Staggered Adoption with Placebos on Both Axes: A Placebo Control Group for Cohort-Time Estimators.
+- Ryu, K. (2026a). Generalized Difference-in-Differences: Extending Honest DiD through an Asymmetric LASSO Penalty. Zenodo, https://doi.org/10.5281/zenodo.24743295; SSRN 7777100, https://ssrn.com/abstract=7777100.
+- Ryu, K. (2026b). Generalized Difference-in-Differences in Practice: A Robustness Audit of Published Studies. Zenodo, https://doi.org/10.5281/zenodo.24744435; SSRN 7777161, https://ssrn.com/abstract=7777161.
+- Ryu, K. (2026c). Treatment Effect Identification When the Transformation Is Unknown: Generalized Difference-in-Differences over the Box–Cox Family. Zenodo, https://doi.org/10.5281/zenodo.24745071; SSRN 7777163, https://ssrn.com/abstract=7777163.
+- Ryu, K. (2026d). Generalized Difference-in-Differences with Synthetic Controls: Fitting the Weights without Weakening the Placebos. Zenodo, https://doi.org/10.5281/zenodo.24745440; SSRN 7777258, https://ssrn.com/abstract=7777258.
+- Ryu, K. (2026e). Staggered Adoption with Placebos on Both Axes: A Placebo Control Group for Cohort-Time Estimators. Zenodo, https://doi.org/10.5281/zenodo.24745823; SSRN 7777299, https://ssrn.com/abstract=7777299.
 
 ## License
 
